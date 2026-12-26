@@ -1,6 +1,10 @@
 # PSGELF
 A PowerShell Module to send logs to a GELF server like Graylog.
 
+**Approximately 1.1 million cumulative package downloads.** PowerShell Gallery counters vary and track package downloads rather than unique users. [PowerShell Gallery statistics for PSGELF](https://www.powershellgallery.com/packages/PSGELF/1.21)
+
+**PSFramework integration.** PSFramework's Graylog logging provider explicitly depends on PSGELF. [PSFramework Graylog provider documentation](https://psframework.org/docs/PSFramework/Logging/loggingto/graylog/)
+
 ## Description
 This repository contains PowerShell functions to send logs to a compatible GELF server like Graylog. I have tested this module on Powershell 4/5 on Windows and lightly tested with Powershell 6 on CentOS 7 and OSX.
 
